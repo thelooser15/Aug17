@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\aug16\\cmsproject\\cmsproject\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|solutionrelative:cmsproject\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\aug16\\cmsproject\\cmsproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|solutionrelative:cmsproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\aug16\\cmsproject\\cmsproject\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|solutionrelative:cmsproject\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\aug16\\cmsproject\\cmsproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|solutionrelative:cmsproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|c:\\users\\nandi\\onedrive\\wiprotraining\\aug16\\cmsproject\\cmsproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224ED1C1-707A-4AFD-9EEA-F0872B35EC4F}|cmsproject\\cmsproject.csproj|solutionrelative:cmsproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "cmsproject\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "cmsproject\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:41:10.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\appsettings.json",
+              "RelativeDocumentMoniker": "cmsproject\\appsettings.json",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\appsettings.json",
+              "RelativeToolTip": "cmsproject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T09:38:03.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Program.cs",
+              "RelativeDocumentMoniker": "cmsproject\\Program.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Program.cs",
+              "RelativeToolTip": "cmsproject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:37:57.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "cmsproject\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "cmsproject\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:37:19.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "cmsproject\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\nandi\\OneDrive\\WiproTraining\\Aug16\\cmsproject\\cmsproject\\Models\\Customer.cs",
+              "RelativeToolTip": "cmsproject\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:36:02.738Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
